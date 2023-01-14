@@ -9,14 +9,14 @@ Professional development opportunities
 Networking opportunities with industry professionals
 Technical seminars and workshops
 Industry connections and job opportunities
-Resources for engineering students, including career advice and information about scholarship opportunities
+Resources for engineering students, including career advice and information about scholarship opportunities.
 To get the most out of our website, we recommend creating an account. This will allow you to access all of the features and resources available on our website, including the ability to RSVP for events and activities, access exclusive content, and connect with other members of the IEM-UMPSS community.
 
 If you have any questions or feedback, please feel free to contact us. We value your input and are always looking for ways to improve our website and services.
 
 Thank you for visiting IEM-UMPSS website and we hope you find it useful and informative.
 
-Best regards,
+Best regards, <br/>
 IEM-UMPSS Team
 
 
